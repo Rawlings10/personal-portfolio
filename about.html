@@ -23,7 +23,39 @@
 </nav>
 
 <main class="content">
-  <h1  data-en="About" data-fr="À propos">About</h1>
+<h1  data-en="About Me" data-fr="À propos">About Me</h1>
+<p  data-en="I am Rawlings Oduwa, a game development student who builds interactive projects in Unreal Engine and Unity." data-fr="Je suis Rawlings Oduwa, étudiant en développement de jeux, et je crée des projets interactifs avec Unreal Engine et Unity.">I am Rawlings Oduwa, a game development student who builds interactive projects in Unreal Engine and Unity.</p>
+<section>
+  <h2  data-en="Education" data-fr="Formation">Education</h2>
+  <button class="project-btn toggle-btn" type="button" data-target="education" aria-expanded="false" data-en="Show / hide" data-fr="Afficher / masquer">Show / hide</button>
+  <div id="education" hidden>
+<ul>
+  <li>College LaSalle - Video Game Programming, 2023 to 2027</li>
+  <li>Relevant course: HTML, CSS and JavaScript (Mobile Web Programming)</li>
+</ul>
+  </div>
+</section>
+<section>
+  <h2  data-en="Technical skills" data-fr="Compétences techniques">Technical skills</h2>
+  <button class="project-btn toggle-btn" type="button" data-target="tech" aria-expanded="false" data-en="Show / hide" data-fr="Afficher / masquer">Show / hide</button>
+  <div id="tech" hidden>
+<ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive web design</li><li>GitHub</li><li>Unreal Engine, Unity, C++, C#</li></ul>
+  </div>
+</section>
+<section>
+  <h2  data-en="Interests" data-fr="Intérêts">Interests</h2>
+  <button class="project-btn toggle-btn" type="button" data-target="interests" aria-expanded="false" data-en="Show / hide" data-fr="Afficher / masquer">Show / hide</button>
+  <div id="interests" hidden>
+<ul><li>Hobby: [your hobby]</li><li>Technology: game engines</li><li>Professional: gameplay programming</li></ul>
+  </div>
+</section>
+<section>
+  <h2  data-en="Career goals" data-fr="Objectifs de carrière">Career goals</h2>
+  <button class="project-btn toggle-btn" type="button" data-target="goals" aria-expanded="false" data-en="Show / hide" data-fr="Afficher / masquer">Show / hide</button>
+  <div id="goals" hidden>
+<ul><li>Developer I want to become: [your goal]</li><li>Skill I want to develop: [skill]</li><li>Future goal: [goal]</li></ul>
+  </div>
+</section>
 </main>
 <footer class="site-footer">
   <ul>
@@ -38,6 +70,7 @@
   </ul>
   <p>&copy; <span id="year">2026</span> Rawlings Oduwa</p>
 </footer>
+<script src="js/toggle.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

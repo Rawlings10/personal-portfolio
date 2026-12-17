@@ -23,7 +23,15 @@
 </nav>
 
 <main class="content">
-  <h1  data-en="Skills" data-fr="Compétences">Skills</h1>
+<h1  data-en="My Skills" data-fr="Compétences">My Skills</h1>
+<p  data-en="These levels are my own self-assessment." data-fr="Ces niveaux sont une auto-évaluation.">These levels are my own self-assessment.</p>
+<div class="filters">
+<button class="project-btn filter-btn" type="button" data-filter="all" data-en="All" data-fr="Tout">All</button>
+<button class="project-btn filter-btn" type="button" data-filter="frontend" data-en="Front-end" data-fr="Front-end">Front-end</button>
+<button class="project-btn filter-btn" type="button" data-filter="concepts" data-en="Concepts" data-fr="Concepts">Concepts</button>
+<button class="project-btn filter-btn" type="button" data-filter="tools" data-en="Tools" data-fr="Outils">Tools</button>
+</div>
+<div id="skill-list" class="skills-grid"></div>
 </main>
 <footer class="site-footer">
   <ul>
@@ -38,6 +46,7 @@
   </ul>
   <p>&copy; <span id="year">2026</span> Rawlings Oduwa</p>
 </footer>
+<script src="js/skills.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

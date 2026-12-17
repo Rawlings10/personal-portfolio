@@ -304,3 +304,9 @@ body {
   .skills-grid, .contact-grid { grid-template-columns: 1fr; }
   .contact-grid .skill-box { overflow-wrap: anywhere; }
 }
+
+/* ===== HOME, ABOUT, SKILLS ===== */
+.home-actions, .filters { display: flex; flex-wrap: wrap; gap: 12px; }
+.project-btn { border: none; cursor: pointer; }
+.content section { margin: 24px 0; }
+.skill-box progress { display: block; width: 100%; margin-top: 10px; accent-color: #0e141c; }

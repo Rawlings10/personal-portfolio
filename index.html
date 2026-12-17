@@ -30,6 +30,7 @@
   <div class="header-container">
 
     <div class="header-text">
+      <p id="greeting" data-en="Welcome!" data-fr="Bienvenue !">Welcome!</p>
       <h1 data-en="RAWLINGS ODUWA" data-fr="RAWLINGS ODUWA">RAWLINGS ODUWA</h1>
 
       <p class="role"
@@ -55,9 +56,9 @@
       </p>
 
       <p class="subtitle"
-         data-en="Currently seeking a Summer 2026 internship."
-         data-fr="À la recherche d’un stage pour l’été 2026.">
-        Currently seeking a <strong>Summer 2026 internship</strong>.
+         data-en="Currently seeking an internship."
+         data-fr="À la recherche d’un stage.">
+        Currently seeking an <strong>internship</strong>.
       </p>
     </div>
 
@@ -84,6 +85,18 @@
 </header>
 
 <main class="content">
+<p class="home-actions">
+  <a href="projects.html" class="project-btn" data-en="View my projects" data-fr="Voir mes projets">View my projects</a>
+  <a href="contact.html" class="project-btn" data-en="Contact me" data-fr="Me contacter">Contact me</a>
+</p>
+<section>
+  <h2  data-en="More about me" data-fr="En savoir plus">More about me</h2>
+  <button class="project-btn toggle-btn" type="button" data-target="more" aria-expanded="false" data-en="Show / hide" data-fr="Afficher / masquer">Show / hide</button>
+  <div id="more" hidden>
+    <p  data-en="I enjoy gameplay programming and level design." data-fr="J’aime la programmation de gameplay et la conception de niveaux.">I enjoy gameplay programming and level design.</p>
+  </div>
+</section>
+
 
   <div class="section-header">
     <h2 data-en="Projects" data-fr="Projets">Projects</h2>
@@ -275,6 +288,8 @@
   </ul>
   <p>&copy; <span id="year">2026</span> Rawlings Oduwa</p>
 </footer>
+<script src="js/toggle.js"></script>
+<script src="js/home.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
