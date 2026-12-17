@@ -1,5 +1,7 @@
 // All projects are stored as an array of objects
 const projects = [
+  { title: "Sentiment", type: "game", tech: "[technology]", page: "project7.html", image: "images/Sentiment.png",
+    en: "Team game jam project: keep monsters out of a family home.", fr: "Projet de game jam en équipe : empêchez les monstres d’entrer dans la maison." },
   { title: "Splink", type: "game", tech: "Unreal Engine", page: "project1.html", image: "images/Splink2.png",
     en: "Collect elements to advance to the next level.", fr: "Trouvez les éléments pour passer au niveau suivant." },
   { title: "Escape Room", type: "game", tech: "Unreal Engine", page: "project2.html", image: "images/EscapeRoomDemo.png",
