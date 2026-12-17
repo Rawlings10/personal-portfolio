@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Echo Protocol | Project Details</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<link rel="icon" type="image/png" href="webicon.png">
+</head>
+
+<body>
+
+<button class="lang-toggle" onclick="toggleLang()">FR</button>
+
+<header class="header">
+<div class="header-container">
+<div class="header-text">
+
+<h1 data-en="Cards war" data-fr="Guerre de cartes">Cards War</h1>
+
+<p class="role"
+data-en="Action and Board Game"
+data-fr="Jeu d'action et de plateau">
+Action and Board Game
+</p>
+
+<hr>
+
+</div>
+</div>
+</header>
+
+<main class="content">
+
+<div class="project-video-wrap">
+<video controls>
+<source src="videos/CardsWar.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="section-header">
+<h2 data-en="Project Description" data-fr="Description du Projet">Project Description</h2>
+<hr>
+</div>
+
+<p class="subtitle"
+     data-en="Built in Unity Engine."
+     data-fr="Développé avec Unity Engine.">
+    Built in Unity Engine.
+  </p>
+  
+<p class="subtitle"
+data-en="This game is a combination of board and action game."
+data-fr="Ce jeu est une combinaison de jeu de société et de jeu d'action.">
+This game is a combination of board and action game.
+</p>
+
+  <p class="subtitle"
+data-en="This game is build with the inspiration of cards and war game."
+data-fr="Ce jeu s'inspire des jeux de cartes et des jeux de guerre.">
+This game is build with the inspiration of cards and war game.
+</p>
+
+   <p class="subtitle"
+data-en="The game begins with a card scene where players draw cards at random. 
+     These cards will then determine the type and number of soldiers that players can use against their enemies during the game.."
+data-fr="La partie commence par une séquence de cartes où les joueurs pigent des cartes au hasard. 
+     Ces cartes détermineront ensuite le type et le nombre de soldats que les joueurs pourront utiliser contre leurs ennemis durant la partie.">
+The game begins with a card scene where players draw cards at random. 
+     These cards will then determine the type and number of soldiers that players can use against their enemies during the game..
+</p>
+
+   <p class="subtitle"
+data-en="On the cards, the Heart represents the Achers, the Diamond represents the Knight, the Club represents the Soldier of Clubs and the Spade represents the Soldier with the Lance."
+data-fr="Sur les cartes, le Cœur représente les Archers, le Carreau représente le Cavalier, le Trèfle représente le Soldat de Trèfle et le Pique représente le Soldat à la Lance.">
+On the cards, the Heart represents the Achers, the Diamond represents the Knight, the Club represents the Soldier of Clubs and the Spade represents the Soldier with the Lance.
+</p>
+
+  <p class="subtitle"
+data-en="For example, if my card shows the 3 of spades, it means I have 3 knights fighting against the value and type of the opponent's card."
+data-fr="Par exemple, si ma carte affiche le 3 de pique, ça veut dire que j'ai 3 cavaliers qui se battent contre la valeur et le type de la carte de mon adversaire.">
+For example, if my card shows the 3 of spades, it means I have 3 knights fighting against the value and type of the opponent's card.
+</p>
+
+     <div class="section-header">
+    <h2 data-en="My Experience" data-fr="Mon Expérience">
+      My Experience
+    </h2>
+    <hr>
+  </div>
+
+     <p class="subtitle"
+     data-en="It was a group project and my very first game."
+     data-fr="C'était un projet de groupe et mon tout premier jeu.">
+    It was a group project and my very first game.
+  </p>
+
+<p class="subtitle"
+     data-en="In this project, I primarily worked on the card scene, the maps, and the AI-controlled enemies."
+     data-fr="Dans ce projet, j'ai principalement travaillé sur la scène des cartes, les cartes et les ennemis contrôlés par l'IA.">
+    In this project, I primarily worked on the card scene, the maps, and the AI-controlled enemies.
+  </p>
+
+     <p class="subtitle"
+     data-en="This project allowed me to learn a lot about AI, lighting, textures and materials in Unity, and this game was the starting point of my journey as a developer."
+     data-fr="Ce projet m'a permis d'en apprendre beaucoup sur l'IA, l'éclairage, les textures et les matériaux dans Unity, et ce jeu a été le point de départ de mon parcours de développeur.">
+    This project allowed me to learn a lot about AI, lighting, textures and materials in Unity, and this game was the starting point of my journey as a developer.
+  </p>
+     
+     <p class="subtitle"
+     data-en="My intensive use of C# in this project extends considerably into object-oriented programming (OOP)."
+     data-fr="Mon utilisation intensive du C# dans ce projet s'étend considérablement à la programmation orientée objet (POO).">
+    My intensive use of C# in this project extends considerably into object-oriented programming (OOP).
+  </p>
+
+       <div class="section-header">
+    <hr>
+  </div>
+
+<div class="project-button-row">
+
+<a href="index.html" class="project-btn"
+data-en="← Back to Portfolio"
+data-fr="← Retour au Portfolio">
+← Back to Portfolio
+</a>
+
+<a href="https://rawlings.itch.io/"
+target="_blank"
+class="project-btn"
+data-en="Play on Itch.io →"
+data-fr="Jouer sur Itch.io →">
+Play on Itch.io →
+</a>
+
+</div>
+
+</main>
+
+<script>
+let currentLang = localStorage.getItem("lang") || "en";
+function applyLang(){
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.innerHTML = el.getAttribute("data-"+currentLang);
+});
+document.querySelector(".lang-toggle").innerText =
+currentLang === "en" ? "FR" : "EN";
+}
+function toggleLang(){
+currentLang = currentLang === "en" ? "fr" : "en";
+localStorage.setItem("lang", currentLang);
+applyLang();
+}
+applyLang();
+</script>
+
+</body>
+</html>

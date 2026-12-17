@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Echo Protocol | Project Details</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+  <link rel="icon" type="image/png" href="webicon.png">
+</head>
+
+<body>
+
+<button class="lang-toggle" onclick="toggleLang()">FR</button>
+
+<header class="header">
+<div class="header-container">
+<div class="header-text">
+
+<h1 data-en="Echo Protocol" data-fr="Protocole Écho">Echo Protocol</h1>
+
+<p class="role"
+data-en="Action Horror Game"
+data-fr="Jeu Action et d'horreur">
+Action Horror Game
+</p>
+
+<hr>
+
+</div>
+</div>
+</header>
+
+<main class="content">
+
+<div class="project-video-wrap">
+<video controls>
+<source src="videos/EscapeRoomDemo.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="section-header">
+<h2 data-en="Project Description" data-fr="Description du Projet">Project Description</h2>
+<hr>
+</div>
+
+  <p class="subtitle"
+     data-en="Built in Unreal Engine."
+     data-fr="Développé avec Unreal Engine.">
+    Built in Unreal Engine.
+  </p>
+
+<p class="subtitle"
+data-en="This is a game in which player is trapped in a haunted house filled with zombies and dangerous creatures."
+data-fr="Il s'agit d'un jeu où le joueur est pris au piège dans une maison hantée remplie de zombies et de créatures dangereuses.">
+This is a game in which player is trapped in a haunted house filled with zombies and dangerous creatures.
+</p>
+
+  <p class="subtitle"
+data-en="The main objective for the player is to find the exit from the house and rescue the hostages from the deadly creatures."
+data-fr="L'objectif principal du joueur est de trouver la sortie de la maison et de sauver les otages des créatures mortelles.">
+The main objective for the player is to find the exit from the house and rescue the hostages from the deadly creatures.
+</p>
+
+<div class="section-header">
+    <h2 data-en="My Experience" data-fr="Mon Expérience">
+      My Experience
+    </h2>
+    <hr>
+  </div>
+
+<p class="subtitle"
+data-en="This is a solo project, my very first game made with Unreal Engine and my second game as a game designer/programmer."
+data-fr="Il s'agit d'un projet solo, mon tout premier jeu fait avec Unreal Engine et mon deuxième jeu en tant que concepteur/programmeur de jeux.">
+This is a solo project, my very first game made with Unreal Engine and my second game as a game designer/programmer.
+</p>
+
+  <p class="subtitle"
+data-en="In this game, I encountered problems with the of mixamo animations and unreal animations and the use of AI for zombies, but after many trials and difficulties, this project now constitutes my knowledge base in the use of the Unreal engine."
+data-fr="Dans ce jeu, j'ai eu des problèmes avec les animations Mixamo et Unreal, ainsi qu'avec l'utilisation de l'IA pour les zombies, mais après de nombreux essais et difficultés, ce projet constitue désormais ma base de connaissances dans l'utilisation du moteur Unreal.">
+In this game, I encountered problems with the of mixamo animations and unreal animations and the use of AI for zombies, but after many trials and difficulties, this project now constitutes my knowledge base in the use of the Unreal engine..
+</p>
+
+<p class="subtitle"
+data-en="I then learned the efficiency of using Unreal's blending space and animation blueprint, the most important aspect being the subsequent learning of the Unreal behavior tree which I then used in other projects to define AI instructions."
+data-fr="J'ai ensuite appris l'efficacité de l'utilisation de l'espace de fusion et du blueprint d'animation d'Unreal, l'aspect le plus important étant l'apprentissage ultérieur de l'arbre de comportement d'Unreal que j'ai ensuite utilisé dans d'autres projets pour définir des instructions d'IA.">
+I then learned the efficiency of using Unreal's blending space and animation blueprint, the most important aspect being the subsequent learning of the Unreal behavior tree which I then used in other projects to define AI instructions.
+</p>
+
+  <p class="subtitle"
+data-en="Constantly following this project makes me feel like this is where my incredible adventure began using unreal engine, and now, with my current knowledge, I see so many things I could have done better and didn't do back then."
+data-fr="Suivre constamment ce projet me donne l'impression que c'est là que mon incroyable aventure avec Unreal Engine a commencé, et maintenant, avec mes connaissances actuelles, je vois tellement de choses que j'aurais pu faire mieux et que je n'ai pas faites à l'époque.">
+Constantly following this project makes me feel like this is where my incredible adventure began using unreal engine, and now, with my current knowledge, I see so many things I could have done better and didn't do back then.
+</p>
+  
+   <div class="section-header">
+    <hr>
+  </div>
+  
+<div class="project-button-row">
+
+<a href="index.html" class="project-btn"
+data-en="← Back to Portfolio"
+data-fr="← Retour au Portfolio">
+← Back to Portfolio
+</a>
+
+<a href="https://rawlings.itch.io/escaperoom"
+target="_blank"
+class="project-btn"
+data-en="Play on Itch.io →"
+data-fr="Jouer sur Itch.io →">
+Play on Itch.io →
+</a>
+
+</div>
+
+</main>
+
+<script>
+let currentLang = localStorage.getItem("lang") || "en";
+function applyLang(){
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.innerHTML = el.getAttribute("data-"+currentLang);
+});
+document.querySelector(".lang-toggle").innerText =
+currentLang === "en" ? "FR" : "EN";
+}
+function toggleLang(){
+currentLang = currentLang === "en" ? "fr" : "en";
+localStorage.setItem("lang", currentLang);
+applyLang();
+}
+applyLang();
+</script>
+
+</body>
+</html>
+

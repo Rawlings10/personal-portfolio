@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Splink | Project Details</title>
+  <link rel="icon" type="image/png" href="webicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button class="lang-toggle" onclick="toggleLang()">FR</button>
+
+<header class="header">
+  <div class="header-container">
+    <div class="header-text">
+
+      <h1 data-en="Splink" data-fr="Splink">Splink</h1>
+
+      <p class="role"
+         data-en="Adventure Strategy Game"
+         data-fr="Jeu de stratégie d'aventure">
+        Adventure Strategy Game
+      </p>
+
+      <hr>
+
+    </div>
+  </div>
+</header>
+
+<main class="content">
+
+  <div class="project-video-wrap">
+  <video controls>
+  <source src="videos/SplinkDemo.mp4" type="video/mp4">
+  </video>
+  </div>
+
+  <div class="section-header">
+    <h2 data-en="Project Description" data-fr="Description du Projet">
+      Project Description
+    </h2>
+    <hr>
+  </div>
+
+  <p class="subtitle"
+     data-en="Built in Unreal Engine."
+     data-fr="Développé avec Unreal Engine.">
+    Built in Unreal Engine.
+  </p>
+
+  <p class="subtitle"
+     data-en="This is a game where players must find all the elements needed to advance to the next level. There are five different types of elements, each with its own representation and meaning."
+     data-fr="Dans ce jeu, les joueurs doivent trouver tous les éléments nécessaires pour passer au niveau suivant. Il existe cinq types d'éléments différents, chacun ayant sa propre représentation et sa propre signification.">
+    This is a game where players must find all the elements needed to advance to the next level. There are five different types of elements, each with its own representation and meaning..
+  </p>
+
+<p class="subtitle"
+     data-en="The orange element reprensent damage."
+     data-fr="L'élément orange représente les dommages.">
+    The orange element reprensent damage.
+  </p>
+  
+  <p class="subtitle"
+     data-en="The green element reprensent HP."
+     data-fr="L'élément vert représente HP.">
+    The green element reprensent HP.
+  </p>
+
+  <p class="subtitle"
+     data-en="The blue element is one of the three required element needed for progression (easy to find and less point)."
+     data-fr="L'élément bleu est l'un des trois éléments nécessaires à la progression (facile à trouver et rapporte moins de points).">
+    The blue element is one of the three required element needed for progression (easy to find and less point).
+  </p>
+
+   <p class="subtitle"
+     data-en="The red element is also another element needed for progression (a little difficult to find and of a higher points than the blue)."
+     data-fr="L'élément rouge est aussi un autre élément nécessaire à la progression (un peu difficile à trouver et d'une valeur supérieure à celle du bleu).">
+    The red element is also another element needed for progression (a little difficult to find and of a higher points  than the blue).
+  </p>
+
+  <p class="subtitle"
+     data-en="The yellow element is the last element needed for progression (difficult to find and has the highest point)."
+     data-fr="L'élément jaune est le dernier élément nécessaire à la progression (difficile à trouver et ayant le point le plus élevé).">
+    The yellow element is the last element needed for progression (difficult to find and has the highest point).
+  </p>
+
+  <div class="section-header">
+    <h2 data-en="My Experience" data-fr="Mon Expérience">
+      My Experience
+    </h2>
+    <hr>
+  </div>
+
+  <p class="subtitle"
+     data-en="It was a solo project, my second game made with Unreal Engine. "
+     data-fr="C'était un projet solo, mon deuxième jeu fait avec Unreal Engine. ">
+    It was a solo project, my second game made with Unreal Engine.
+  </p>
+
+  <p class="subtitle"
+     data-en="This game allowed me to deepen my knowledge of level design, a key concept in the different stages of game development."
+     data-fr="Ce jeu m'a permis d'approfondir mes connaissances en conception de niveaux, un concept clé aux différentes étapes du développement d'un jeu.">
+    This game allowed me to deepen my knowledge of level design, a key concept in the different stages of game development.
+  </p>
+
+  <p class="subtitle"
+     data-en="I was also able to improve my mastery of Unreal's tools, such as the sequencer, and above all, the menu design (user interface) enriched my experience in designing user interface."
+     data-fr="J'ai aussi pu améliorer ma maîtrise des outils d'Unreal, comme le séquenceur, et surtout, la conception des menus (interface utilisateur) a enrichi mon expérience dans ce domaine.">
+    I was also able to improve my mastery of Unreal's tools, such as the sequencer, and above all, the menu design (user interface) enriched my experience in designing user interface.
+  </p>
+
+  <div class="section-header">
+    <hr>
+  </div>
+
+  <div class="project-actions">
+    <a href="index.html" class="project-btn"
+       data-en="← Back to Portfolio"
+       data-fr="← Retour au Portfolio">
+      ← Back to Portfolio
+    </a>
+
+    <a href="https://rawlings.itch.io/splink" target="_blank" class="project-btn"
+       data-en="View on Itch.io →"
+       data-fr="Voir sur Itch.io →">
+      View on Itch.io →
+    </a>
+  </div>
+
+</main>
+
+<script>
+let currentLang = localStorage.getItem("lang") || "en";
+
+function applyLang() {
+  document.querySelectorAll("[data-en]").forEach(el => {
+    el.innerHTML = el.getAttribute("data-" + currentLang);
+  });
+
+  document.querySelector(".lang-toggle").innerText =
+    currentLang === "en" ? "FR" : "EN";
+}
+
+function toggleLang() {
+  currentLang = currentLang === "en" ? "fr" : "en";
+  localStorage.setItem("lang", currentLang);
+  applyLang();
+}
+
+applyLang();
+</script>
+
+</body>
+</html>
