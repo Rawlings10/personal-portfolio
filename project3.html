@@ -5,14 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Last Colony | Project Details</title>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/style.css">
 
   <link rel="icon" type="image/png" href="webicon.png">
 </head>
 
 <body>
 
-<button class="lang-toggle" onclick="toggleLang()">FR</button>
+<nav class="site-nav">
+  <button class="menu-toggle" type="button" aria-expanded="false">Menu</button>
+  <ul class="nav-links">
+      <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+      <li><a href="about.html" data-en="About" data-fr="À propos">About</a></li>
+      <li><a href="skills.html" data-en="Skills" data-fr="Compétences">Skills</a></li>
+      <li><a href="projects.html" data-en="Projects" data-fr="Projets">Projects</a></li>
+      <li><a href="game.html" data-en="Game" data-fr="Jeu">Game</a></li>
+      <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+  </ul>
+  <button class="lang-toggle" type="button">FR</button>
+</nav>
+
 
 <header class="header">
 <div class="header-container">
@@ -77,14 +89,20 @@ Play on Itch.io →
 
 </main>
 
-<script>
-let currentLang = localStorage.getItem("lang") || "en";
-function applyLang(){document.querySelectorAll("[data-en]").forEach(el=>{el.innerHTML=el.getAttribute("data-"+currentLang);});
-document.querySelector(".lang-toggle").innerText=currentLang==="en"?"FR":"EN";}
-function toggleLang(){currentLang=currentLang==="en"?"fr":"en";localStorage.setItem("lang",currentLang);applyLang();}
-applyLang();
-</script>
-
+<footer class="site-footer">
+  <ul>
+      <li><a href="index.html" data-en="Home" data-fr="Accueil">Home</a></li>
+      <li><a href="about.html" data-en="About" data-fr="À propos">About</a></li>
+      <li><a href="skills.html" data-en="Skills" data-fr="Compétences">Skills</a></li>
+      <li><a href="projects.html" data-en="Projects" data-fr="Projets">Projects</a></li>
+      <li><a href="game.html" data-en="Game" data-fr="Jeu">Game</a></li>
+      <li><a href="contact.html" data-en="Contact" data-fr="Contact">Contact</a></li>
+      <li><a href="https://github.com/Rawlings10">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/rawlings-oduwa-32066b2a7">LinkedIn</a></li>
+  </ul>
+  <p>&copy; <span id="year">2026</span> Rawlings Oduwa</p>
+</footer>
+<script src="js/main.js"></script>
 </body>
 </html>
 
