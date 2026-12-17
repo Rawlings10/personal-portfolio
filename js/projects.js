@@ -1,11 +1,11 @@
 // All projects are stored as an array of objects
 const projects = [
-  { title: "Splink", type: "game", tech: "Unreal Engine", page: "project1.html", image: "images/Splink.png",
+  { title: "Splink", type: "game", tech: "Unreal Engine", page: "project1.html", image: "images/Splink2.png",
     en: "Collect elements to advance to the next level.", fr: "Trouvez les éléments pour passer au niveau suivant." },
   { title: "Escape Room", type: "game", tech: "Unreal Engine", page: "project2.html", image: "images/EscapeRoomDemo.png",
     en: "Escape a haunted house and rescue the hostages.", fr: "Fuyez une maison hantée et sauvez les otages." },
-  { title: "Last Colony", type: "game", tech: "[technology]", page: "project3.html", image: "images/LastColony.png",
-    en: "A survival strategy prototype about resource management.", fr: "Prototype de survie axé sur la gestion des ressources." },
+  { title: "Parallax", type: "game", tech: "Unreal Engine", page: "project3.html", image: "images/Parallax.png",
+    en: "Solo Brackeys game jam entry: find the robot infected with a virus.", fr: "Projet solo pour la game jam de Brackeys : trouvez le robot infecté par un virus." },
   { title: "Cards War", type: "game", tech: "[technology]", page: "project4.html", image: "images/CardsWar.png",
     en: "A mix of board game and action game.", fr: "Un mélange de jeu de plateau et d'action." },
   { title: "The Level is Empty", type: "game", tech: "[technology]", page: "project5.html", image: "images/LevelIsEmptyDemo.png",
