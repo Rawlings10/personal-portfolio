@@ -4,7 +4,7 @@ const projects = [
     en: "Multiplayer survival game set in Mali. Internship at Baobab Games.", fr: "Jeu de survie multijoueur au Mali. Stage chez Baobab Games." },
   { title: "Sentiment", type: "game", tech: "Unreal Engine", page: "project7.html", image: "images/Sentiment.png",
     en: "Team game jam project: keep monsters out of a family home.", fr: "Projet de game jam en équipe : empêchez les monstres d’entrer dans la maison." },
-  { title: "Splink", type: "game", tech: "Unreal Engine", page: "project1.html", image: "images/Splink2.png",
+  { title: "Splink", type: "game", tech: "Unreal Engine", page: "project1.html", image: "images/Splink.png",
     en: "Collect elements to advance to the next level.", fr: "Trouvez les éléments pour passer au niveau suivant." },
   { title: "Escape Room", type: "game", tech: "Unreal Engine", page: "project2.html", image: "images/EscapeRoomDemo.png",
     en: "Escape a haunted house and rescue the hostages.", fr: "Fuyez une maison hantée et sauvez les otages." },
