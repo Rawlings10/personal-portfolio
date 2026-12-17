@@ -23,7 +23,29 @@
 </nav>
 
 <main class="content">
-  <h1  data-en="Contact" data-fr="Contact">Contact</h1>
+<h1  data-en="Contact Me" data-fr="Contactez-moi">Contact Me</h1>
+<ul>
+  <li>Rawlings Oduwa</li>
+  <li><a href="mailto:Rawllingsoduwa@gmail.com">Rawllingsoduwa@gmail.com</a></li>
+  <li><a href="https://github.com/Rawlings10">GitHub</a></li>
+  <li><a href="https://www.linkedin.com/in/rawlings-oduwa-32066b2a7">LinkedIn</a></li>
+</ul>
+<form id="contact-form" class="contact-form" novalidate>
+  <label for="name" data-en="Full name" data-fr="Nom complet">Full name</label>
+  <input type="text" id="name">
+  <p class="error" id="name-error" aria-live="polite"></p>
+  <label for="email" data-en="Email address" data-fr="Adresse courriel">Email address</label>
+  <input type="email" id="email">
+  <p class="error" id="email-error" aria-live="polite"></p>
+  <label for="subject" data-en="Subject" data-fr="Sujet">Subject</label>
+  <input type="text" id="subject">
+  <p class="error" id="subject-error" aria-live="polite"></p>
+  <label for="message" data-en="Message" data-fr="Message">Message</label>
+  <textarea id="message" rows="5"></textarea>
+  <p class="error" id="message-error" aria-live="polite"></p>
+  <button type="submit" class="project-btn" data-en="Submit" data-fr="Envoyer">Submit</button>
+  <p id="success" role="status"></p>
+</form>
 </main>
 <footer class="site-footer">
   <ul>
@@ -38,6 +60,7 @@
   </ul>
   <p>&copy; <span id="year">2026</span> Rawlings Oduwa</p>
 </footer>
+<script src="js/validation.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

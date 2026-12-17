@@ -310,3 +310,13 @@ body {
 .project-btn { border: none; cursor: pointer; }
 .content section { margin: 24px 0; }
 .skill-box progress { display: block; width: 100%; margin-top: 10px; accent-color: #0e141c; }
+
+/* ===== PROJECTS AND CONTACT ===== */
+#search, .contact-form input, .contact-form textarea { box-sizing: border-box; width: 100%; max-width: 500px; padding: 10px; border-radius: 6px; border: 1px solid #7aa2ff; font: inherit; }
+#search { display: block; margin: 6px 0 16px; }
+.contact-form { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.error { color: #ff9b9b; margin: 0; }
+.project-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+.filters { margin-bottom: 20px; }
+.content a { color: #7aa2ff; }
+.content a.project-btn { color: #0e141c; }

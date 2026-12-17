@@ -23,7 +23,16 @@
 </nav>
 
 <main class="content">
-  <h1  data-en="Projects" data-fr="Projets">Projects</h1>
+<h1  data-en="Projects" data-fr="Projets">Projects</h1>
+<label for="search">Search by name</label>
+<input type="search" id="search">
+<div class="filters">
+<button type="button" class="project-btn filter-btn" data-filter="all" data-en="All" data-fr="Tout">All</button>
+<button type="button" class="project-btn filter-btn" data-filter="game" data-en="Games" data-fr="Jeux">Games</button>
+<button type="button" class="project-btn filter-btn" data-filter="course" data-en="Course work" data-fr="Travaux du cours">Course work</button>
+</div>
+<p id="no-results" hidden data-en="No project found." data-fr="Aucun projet trouvé.">No project found.</p>
+<div id="project-list" class="project-grid"></div>
 </main>
 <footer class="site-footer">
   <ul>
@@ -38,6 +47,7 @@
   </ul>
   <p>&copy; <span id="year">2026</span> Rawlings Oduwa</p>
 </footer>
+<script src="js/projects.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
