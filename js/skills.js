@@ -9,7 +9,7 @@ class Skill {
   createCard() {
     const card = document.createElement("div");
     card.className = "skill-box";
-    card.textContent = this.name;
+    card.textContent = this.name + " (" + this.level + "/5)";
 
     const bar = document.createElement("progress");
     bar.max = 5;
@@ -22,24 +22,36 @@ class Skill {
 
 // Change the last number to rate yourself honestly
 const skills = [
-  new Skill("HTML5", "frontend", 3),
-  new Skill("CSS3", "frontend", 3),
-  new Skill("JavaScript", "frontend", 3),
+  new Skill("HTML5", "frontend", 4.5),
+  new Skill("CSS3", "frontend", 4),
+  new Skill("JavaScript", "frontend", 3.5),
   new Skill("Responsive Design", "frontend", 3),
-  new Skill("Variables and Data Types", "concepts", 3),
-  new Skill("Conditional Statements", "concepts", 3),
-  new Skill("Loops", "concepts", 3),
-  new Skill("Functions", "concepts", 3),
-  new Skill("Arrays", "concepts", 3),
-  new Skill("Objects", "concepts", 3),
-  new Skill("Classes and Constructors", "concepts", 3),
-  new Skill("Inheritance", "concepts", 3),
-  new Skill("Static Methods", "concepts", 3),
-  new Skill("DOM Manipulation", "concepts", 3),
-  new Skill("Visual Studio Code", "tools", 3),
-  new Skill("Browser Developer Tools", "tools", 3),
-  new Skill("GitHub", "tools", 3),
+  new Skill("Variables and Data Types", "concepts", 5),
+  new Skill("Conditional Statements", "concepts", 5),
+  new Skill("Loops", "concepts", 5),
+  new Skill("Functions", "concepts", 5),
+  new Skill("Arrays", "concepts", 5),
+  new Skill("Objects", "concepts", 4.5),
+  new Skill("Classes and Constructors", "concepts", 4.5),
+  new Skill("Inheritance", "concepts", 4.5),
+  new Skill("Static Methods", "concepts", 5),
+  new Skill("DOM Manipulation", "concepts", 4),
+  new Skill("C#", "languages", 4.5),
+  new Skill("Java", "languages", 4),
+  new Skill("C++", "languages", 3.5),
+  new Skill("SQL", "languages", 3),
+  new Skill("Python", "languages", 3),
+  new Skill("Unreal Engine", "game", 5),
+  new Skill("Unity", "game", 4.5),
+  new Skill("Blender", "game", 4),
+  new Skill("Networking", "game", 3),
+  new Skill("Visual Studio Code", "tools", 5),
+  new Skill("Browser Developer Tools", "tools", 5),
+  new Skill("GitHub", "tools", 5),
   new Skill("GitHub Pages", "tools", 3),
+  new Skill("Perforce", "tools", 5),
+  new Skill("Unity Version Control", "tools", 4.5),
+  new Skill("Agile", "tools", 5)
 ];
 
 const skillList = document.getElementById("skill-list");
