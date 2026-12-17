@@ -320,3 +320,10 @@ body {
 .filters { margin-bottom: 20px; }
 .content a { color: #7aa2ff; }
 .content a.project-btn { color: #0e141c; }
+
+/* ===== HOME SUMMARY ===== */
+.home-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-bottom: 30px; }
+.more-card { display: flex; align-items: center; justify-content: center; text-align: center; font-weight: bold; text-decoration: none; }
+.profile-icons { margin-top: 20px; }
+@media (max-width: 1000px) { .home-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .home-grid { grid-template-columns: 1fr; } }
