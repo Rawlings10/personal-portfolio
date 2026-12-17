@@ -1,0 +1,111 @@
+:root{--bg:#000;--nav:#035423;--text:#fff;--green:#2fbf6a;--panel:#dff1fb;--panel-text:#0b2a3a;--cell-a:#16c733;--cell-b:#d3e9f6;--snake:#035423;--head:#0a8a3c;--food:#d93a3a;--err:#c0392b}
+.game button{
+    background-color:var(--nav);
+    padding:10px 15px;
+    color:white;
+    font:inherit;
+    font-weight:bold;
+    border:0;
+    border-radius:6px;
+    cursor:pointer}
+.game button:disabled{
+    opacity:.5;
+    cursor:not-allowed}
+.game button.alt{
+    background:#1b1b1b;
+    border:1px solid var(--nav)}
+.game .controls{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:14px}
+.game .text{
+    display:flex;
+    gap:28px;
+    margin-bottom:18px}
+.game .text h3{
+    font-size:18px}
+.game .text b{
+    color:var(--green)}
+.game .row{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap}
+.game .arena{
+    background:var(--panel);
+    color:var(--panel-text);
+    padding:24px 16px;
+    margin-bottom:24px;
+    display:flex;
+    flex-direction:column;
+    align-items:center}
+.game .board-wrap{
+    position:relative;
+    width:100%;
+    max-width:450px}
+.game canvas{
+    width:100%;
+    height:auto;
+    aspect-ratio:1;
+    display:block;
+    border:3px solid var(--nav);
+    background:var(--cell-a)}
+.game .overlay{
+    position:absolute;
+    inset:0;display:none;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:10px;padding:16px;
+    text-align:center;
+    background:rgba(46, 45, 45, 0.92)}
+.game .overlay.show{
+    display:flex}
+.game .overlay h2{
+    font-size:28px}
+.game .save{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    justify-content:center}
+.game .save input{
+    padding:10px 12px;
+    border:2px solid var(--nav);
+    border-radius:6px;font:inherit;
+    width:170px;
+    color:var(--panel-text);
+    background:#ffffff}
+.game .err{
+    color:var(--err);
+    font-size:14px;
+    font-weight:600;
+    min-height:18px}
+.game .hint{
+    font-size:13px;
+    margin-top:12px;
+    opacity:.75}
+.game .pad{
+    display:grid;
+    grid-template-columns:repeat(3,54px);
+    gap:6px;
+    margin-top:14px}
+.game .pad button{
+    padding:12px 0}
+.game table{width:100%;
+    max-width:520px;
+    border-collapse:collapse;
+    background:var(--panel);
+    color:var(--panel-text)}
+.game th,.game td{padding:10px 14px;
+    text-align:left;
+    border-bottom:1px solid #b9d6e6}
+.game th{
+    background:var(--nav);
+    color:#fff}
+.game td:last-child,.game th:last-child{
+    text-align:right}
+.game .empty{
+    color:#9fb5a8;
+    padding:20px 0}
+.game section{margin:16px 0}
+.game *{box-sizing:border-box}

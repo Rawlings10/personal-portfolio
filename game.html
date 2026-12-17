@@ -6,6 +6,7 @@
   <title>Game | Rawlings Oduwa</title>
   <link rel="icon" type="image/png" href="webicon.png">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
 </head>
 <body>
 
@@ -22,8 +23,46 @@
   <button class="lang-toggle" type="button">FR</button>
 </nav>
 
-<main class="content">
-  <h1  data-en="Game" data-fr="Jeu">Game</h1>
+<main class="content game">
+<h1 data-en="Snake Arena" data-fr="Arène du serpent">Snake Arena</h1>
+<p data-en="Press Start and steer with W, A, S, D or the on-screen buttons. Each food is worth 10 points. Hitting a wall or yourself ends the game. Fill the whole board to win." data-fr="Appuyez sur Start et dirigez avec W, A, S, D ou les boutons à l’écran. Chaque nourriture vaut 10 points. Toucher un mur ou votre corps termine la partie. Remplissez tout le plateau pour gagner.">Press Start and steer with W, A, S, D or the on-screen buttons. Each food is worth 10 points. Hitting a wall or yourself ends the game. Fill the whole board to win.</p>
+<section>
+<div class="controls">
+      <button type="button" id="startBtn">Start</button>
+      <button type="button" id="pauseBtn" disabled>Pause</button>
+    </div>
+    <div class="text">
+      <h3>Score: <b id="score">0</b></h3>
+      <h3>Highest: <b id="best">0</b></h3>
+      <h3>Length: <b id="len">3</b></h3>
+    </div>
+  </section>
+  <section class="arena">
+    <div class="board-wrap">
+      <canvas id="cv" width="450" height="450"></canvas>
+      <div id="ready" class="overlay show"><h2>Ready?</h2><p>Press Start, then use W A S D.</p></div>
+      <div id="over" class="overlay">
+        <h2 id="overTitle">Game Over</h2>
+        <p>Your score: <b id="finalScore">0</b></p>
+        <div class="save">
+          <input id="name" type="text" maxlength="12" placeholder="Your name" autocomplete="off">
+          <button type="button" id="saveBtn">Save Score</button>
+        </div>
+        <div id="err" class="err"></div>
+        <button type="button" id="againBtn" class="alt">Play Again</button>
+      </div>
+    </div>
+    <div class="pad">
+      <span></span><button type="button" data-k="w">W</button><span></span>
+      <button type="button" data-k="a">A</button><button type="button" data-k="s">S</button><button type="button" data-k="d">D</button>
+    </div>
+    <p class="hint">15×15 board · 10 points per food</p>
+  </section>
+
+<section>
+  <h2 data-en="Leaderboard" data-fr="Classement">Leaderboard</h2>
+  <div id="lb"></div>
+</section>
 </main>
 <footer class="site-footer">
   <ul>
@@ -38,6 +77,7 @@
   </ul>
   <p>&copy; <span id="year">2026</span> Rawlings Oduwa</p>
 </footer>
+<script src="js/game.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>
