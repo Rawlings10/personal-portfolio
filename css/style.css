@@ -333,3 +333,6 @@ body {
 .site-nav a { color: #fff; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: #fff; text-decoration: underline; text-underline-offset: 6px; }
 .menu-toggle { color: #fff; border-color: #fff; }
+
+/* Keep the text visible on the "View all skills" card */
+.content a.skill-box { color: #0e141c; }
