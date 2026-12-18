@@ -1,8 +1,8 @@
-:root{--bg:#000;--nav:#035423;--text:#fff;--green:#2fbf6a;--panel:#dff1fb;--panel-text:#0b2a3a;--cell-a:#16c733;--cell-b:#d3e9f6;--snake:#035423;--head:#0a8a3c;--food:#d93a3a;--err:#c0392b}
+:root{--bg:#000;--nav:#7aa2ff;--text:#fff;--green:#7aa2ff;--panel:#dff1fb;--panel-text:#0b2a3a;--cell-a:#7aa2ff;--cell-b:#d3e9f6;--snake:#1b3a8a;--head:#0e141c;--food:#d93a3a;--err:#c0392b}
 .game button{
     background-color:var(--nav);
     padding:10px 15px;
-    color:white;
+    color:#0e141c;
     font:inherit;
     font-weight:bold;
     border:0;
@@ -101,7 +101,7 @@
     border-bottom:1px solid #b9d6e6}
 .game th{
     background:var(--nav);
-    color:#fff}
+    color:#0e141c}
 .game td:last-child,.game th:last-child{
     text-align:right}
 .game .empty{
@@ -109,3 +109,5 @@
     padding:20px 0}
 .game section{margin:16px 0}
 .game *{box-sizing:border-box}
+
+.game button.alt{background:#0e141c;color:#7aa2ff;border:1px solid #7aa2ff}
