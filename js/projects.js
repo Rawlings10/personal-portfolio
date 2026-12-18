@@ -20,6 +20,8 @@ const projects = [
 
 // Coded projects: each one links to its GitHub repository
 const codeProjects = [
+  { title: "Snake Game", tech: "HTML, CSS, JavaScript", link: "https://github.com/Rawlings10/SnakeGame",
+    en: "A web version of the Snake game built with HTML, CSS and JavaScript.", fr: "Une version web du jeu Snake créée avec HTML, CSS et JavaScript." },
   { title: "Maze Game", tech: "C#", link: "https://github.com/Rawlings10/Maze-Game",
     en: "An endless maze game in the console where the walls build dynamically.", fr: "Un jeu de labyrinthe infini dans la console où les murs se construisent dynamiquement." },
   { title: "Beginner C#", tech: "C#", link: "https://github.com/Rawlings10/Structured-Programming-C-Sharp",
