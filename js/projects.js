@@ -16,10 +16,24 @@ const projects = [
     en: "Game jam: find the exit of a dark world with a scanner.", fr: "Game jam : trouvez la sortie d'un monde obscur avec un scanner." },
   { title: "fanXsy", type: "game", tech: "Unreal Engine", page: "project6.html", image: "images/fanXsy.png",
     en: "An action adventure game.", fr: "Un jeu d'action et d'aventure." }
-  // Course work: copy a line above, use type: "course" and page: "projects/project-01/index.html"
+];
+
+// Coded projects: each one links to its GitHub repository
+const codeProjects = [
+  { title: "Maze Game", tech: "C#", link: "https://github.com/Rawlings10/Maze-Game",
+    en: "An endless maze game in the console where the walls build dynamically.", fr: "Un jeu de labyrinthe infini dans la console où les murs se construisent dynamiquement." },
+  { title: "Beginner C#", tech: "C#", link: "https://github.com/Rawlings10/Structured-Programming-C-Sharp",
+    en: "Different topics for beginners in C#.", fr: "Différents sujets pour débutants en C#." },
+  { title: "Escape Room", tech: "C#", link: "https://github.com/Rawlings10/project",
+    en: "A console game where you solve puzzles to find your way out.", fr: "Un jeu console où vous résolvez des énigmes pour trouver la sortie." },
+  { title: "Age of War Remake", tech: "Java", link: "https://github.com/James-GitHub11/AgeOfWarRemake",
+    en: "A remake of Age of War in the console.", fr: "Une version console du jeu Age of War." },
+  { title: "Quiz Making App", tech: "C++", link: "https://github.com/SantySantos/ADSProject-ConsoleBasedQuizApplication",
+    en: "A console app to play quizzes, create your own questions and download results as a CSV file.", fr: "Une application console pour jouer à des quiz, créer vos questions et télécharger les résultats en CSV." }
 ];
 
 const list = document.getElementById("project-list");
+const codeList = document.getElementById("code-list");
 const search = document.getElementById("search");
 let category = "all";
 
@@ -53,15 +67,38 @@ function createCard(project) {
   return card;
 }
 
+function createCodeCard(project) {
+  const card = makeElement("article", "", "project-card");
+  const link = makeElement("a", currentLang === "en" ? "View on GitHub →" : "Voir sur GitHub →", "project-btn");
+  link.href = project.link;
+  link.target = "_blank";
+  card.append(
+    makeElement("h3", project.title),
+    makeElement("p", project[currentLang]),
+    makeElement("p", (currentLang === "en" ? "Technology: " : "Technologie : ") + project.tech),
+    link
+  );
+  return card;
+}
+
 function showProjects() {
   const word = search.value.trim().toLowerCase();
   const matches = projects.filter((project) =>
     (category === "all" || project.type === category) &&
     project.title.toLowerCase().includes(word));
 
+  const codeMatches = codeProjects.filter((project) =>
+    (category === "all" || category === "code") &&
+    project.title.toLowerCase().includes(word));
+
   list.innerHTML = "";
+  codeList.innerHTML = "";
   matches.forEach((project) => list.appendChild(createCard(project)));
-  document.getElementById("no-results").hidden = matches.length > 0;
+  codeMatches.forEach((project) => codeList.appendChild(createCodeCard(project)));
+
+  document.getElementById("game-section").hidden = matches.length === 0;
+  document.getElementById("code-section").hidden = codeMatches.length === 0;
+  document.getElementById("no-results").hidden = matches.length + codeMatches.length > 0;
 }
 
 search.addEventListener("input", showProjects);
