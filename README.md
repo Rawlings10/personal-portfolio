@@ -20,7 +20,8 @@ HTML5, CSS3 (Flexbox, Grid, media queries), JavaScript, GitHub and GitHub Pages.
 - Videos on the home page play on hover (tap on phones)
 - Show/hide sections on the About page
 - Skill ratings with category filters
-- Project search and filtering
+- Project search and filtering (game projects and coded projects)
+- Coded projects section with links to GitHub repositories (C#, Java, C++, HTML, CSS and JavaScript)
 - Contact form validation (client-side only, no message is sent)
 
 ## Game: Snake Arena
